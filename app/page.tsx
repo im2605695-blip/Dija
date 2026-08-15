@@ -7,259 +7,310 @@ const collections = [
     title: "Private Celebrations",
     description: "Engagements · Weddings · Birthdays · Graduations",
     image: "/images/engagement-favor-01.jpg",
+    href: "/collections/private-celebrations",
   },
   {
     number: "02",
     title: "Seasonal Moments",
     description: "Ramadan · Eid · New Year · Seasons",
     image: "/images/ramadan-iftar-box-01.jpg",
+    href: "/collections/seasonal",
   },
   {
     number: "03",
     title: "Corporate Experiences",
     description: "Events · Buffets · Branded Gifts",
     image: "/images/corporate-gift-box-01.jpg",
+    href: "/collections/corporate",
   },
   {
     number: "04",
     title: "Signature Catering",
     description: "Buffets · Iftar · Desserts · Drinks",
     image: "/images/buffet-01.jpg",
+    href: "/collections/catering",
   },
 ];
 
 const gallery = [
   {
+    slug: "engagement-favor",
     image: "/images/engagement-favor-01.jpg",
     title: "Engagement Favors",
     category: "Private Celebrations",
   },
   {
+    slug: "wedding-favor",
     image: "/images/wedding-favor-01.jpg",
     title: "Wedding Favors",
     category: "Private Celebrations",
   },
   {
+    slug: "birthday-favor",
     image: "/images/birthday-favor-01.jpg",
     title: "Birthday Favors",
     category: "Private Celebrations",
   },
   {
+    slug: "newborn-favor",
     image: "/images/newborn-favor-01.jpg",
     title: "Newborn Favors",
     category: "Private Celebrations",
   },
   {
+    slug: "graduation-favor",
     image: "/images/graduation-favor-01.jpg",
     title: "Graduation Favors",
     category: "Private Celebrations",
   },
   {
+    slug: "acrylic-favor",
     image: "/images/acrylic-favor-01.jpg",
     title: "Acrylic Favors",
     category: "Signature Favors",
   },
   {
+    slug: "candle-favor",
     image: "/images/candle-favor-01.jpg",
     title: "Candle Favors",
     category: "Signature Favors",
   },
   {
+    slug: "perfume-favor",
     image: "/images/perfume-favor-01.jpg",
     title: "Perfume Favors",
     category: "Signature Favors",
   },
   {
+    slug: "jar-favor",
     image: "/images/jar-favor-01.jpg",
     title: "Jar Favors",
     category: "Signature Favors",
   },
   {
+    slug: "tasbeeh-favor",
     image: "/images/tasbeeh-favor-01.jpg",
     title: "Tasbeeh Favors",
     category: "Signature Favors",
   },
   {
+    slug: "ramadan-iftar-box",
     image: "/images/ramadan-iftar-box-01.jpg",
     title: "Ramadan Iftar Box",
     category: "Seasonal Moments",
   },
   {
+    slug: "eid-gift-box",
     image: "/images/eid-gift-box-01.jpg",
     title: "Eid Gift Box",
     category: "Seasonal Moments",
   },
   {
+    slug: "new-year-gifts",
     image: "/images/new-year-gift-01.jpg",
     title: "New Year Gifts",
     category: "Seasonal Moments",
   },
   {
+    slug: "branded-caps",
     image: "/images/branded-cap-01.jpg",
     title: "Branded Caps",
     category: "Corporate Gifts",
   },
   {
+    slug: "branded-mugs",
     image: "/images/branded-mug-01.jpg",
     title: "Branded Mugs",
     category: "Corporate Gifts",
   },
   {
+    slug: "branded-notebooks",
     image: "/images/branded-notebook-01.jpg",
     title: "Branded Notebooks",
     category: "Corporate Gifts",
   },
   {
+    slug: "branded-pens",
     image: "/images/branded-pen-01.jpg",
     title: "Branded Pens",
     category: "Corporate Gifts",
   },
   {
+    slug: "branded-tshirts",
     image: "/images/branded-tshirt-01.jpg",
     title: "Branded T-Shirts",
     category: "Corporate Gifts",
   },
   {
+    slug: "branded-keychains",
     image: "/images/branded-keychain-01.jpg",
     title: "Branded Keychains",
     category: "Corporate Gifts",
   },
   {
+    slug: "corporate-gift-boxes",
     image: "/images/corporate-gift-box-01.jpg",
     title: "Corporate Gift Boxes",
     category: "Corporate Experiences",
   },
   {
+    slug: "corporate-iftar",
     image: "/images/corporate-iftar-box-01.jpg",
     title: "Corporate Iftar",
     category: "Corporate Experiences",
   },
   {
+    slug: "event-iftar-boxes",
     image: "/images/event-iftar-box-01.jpg",
     title: "Event Iftar Boxes",
     category: "Corporate Experiences",
   },
   {
+    slug: "buffet-experience",
     image: "/images/buffet-01.jpg",
     title: "Buffet Experience",
     category: "Catering",
   },
   {
+    slug: "elegant-buffet",
     image: "/images/buffet-02.jpg",
     title: "Elegant Buffet",
     category: "Catering",
   },
   {
+    slug: "event-buffet",
     image: "/images/buffet-03.jpg",
     title: "Event Buffet",
     category: "Catering",
   },
   {
+    slug: "signature-buffet",
     image: "/images/buffet-04.jpg",
     title: "Signature Buffet",
     category: "Catering",
   },
   {
+    slug: "finger-food",
     image: "/images/finger-food-01.jpg",
     title: "Finger Food",
     category: "Catering",
   },
   {
+    slug: "event-bites",
     image: "/images/finger-food-02.jpg",
     title: "Event Bites",
     category: "Catering",
   },
   {
+    slug: "signature-bites",
     image: "/images/finger-food-03.jpg",
     title: "Signature Bites",
     category: "Catering",
   },
   {
+    slug: "corporate-breakfast-box",
     image: "/images/corporate-iftar-box-01.jpg",
     title: "Corporate Breakfast Box",
     category: "Breakfast Boxes",
   },
   {
+    slug: "iftar-box",
     image: "/images/iftar-01.jpg",
     title: "Iftar Box",
     category: "Breakfast Boxes",
   },
   {
+    slug: "dessert-box",
     image: "/images/dessert-box-01.jpg",
     title: "Dessert Box",
     category: "Desserts & Drinks",
   },
   {
+    slug: "dessert-and-drinks",
     image: "/images/dessert-drinks-box-01.jpg",
     title: "Dessert & Drinks",
     category: "Desserts & Drinks",
   },
   {
+    slug: "drinks-box",
     image: "/images/drinks-box-01.jpg",
     title: "Drinks Box",
     category: "Desserts & Drinks",
   },
   {
+    slug: "chocolate-box",
     image: "/images/chocolate-box-01.jpg",
     title: "Chocolate Box",
     category: "Sweet Gifts",
   },
   {
+    slug: "luxury-chocolate-box",
     image: "/images/chocolate-box-02.jpg",
     title: "Luxury Chocolate Box",
     category: "Sweet Gifts",
   },
   {
+    slug: "signature-chocolate",
     image: "/images/chocolate-01.jpg",
     title: "Signature Chocolate",
     category: "Sweet Gifts",
   },
   {
+    slug: "luxury-chocolate",
     image: "/images/chocolate-02.jpg",
     title: "Luxury Chocolate",
     category: "Sweet Gifts",
   },
   {
+    slug: "chocolate-gifts",
     image: "/images/chocolate-03.jpg",
     title: "Chocolate Gifts",
     category: "Sweet Gifts",
   },
   {
+    slug: "custom-chocolates",
     image: "/images/chocolate-04.jpg",
     title: "Custom Chocolates",
     category: "Sweet Gifts",
   },
   {
+    slug: "custom-chocolate-favors",
     image: "/images/custom-chocolate-favors-01.jpg",
     title: "Custom Chocolate Favors",
     category: "Sweet Gifts",
   },
   {
+    slug: "luxury-gift-box",
     image: "/images/gift-box-01.jpg",
     title: "Luxury Gift Box",
     category: "Gift Collections",
   },
   {
+    slug: "premium-gift-box",
     image: "/images/gift-box-02.jpg",
     title: "Premium Gift Box",
     category: "Gift Collections",
   },
   {
+    slug: "personalized-gift",
     image: "/images/gift-box-03.jpg",
     title: "Personalized Gift",
     category: "Gift Collections",
   },
   {
+    slug: "elegant-gift-box",
     image: "/images/gift-box-04.jpg",
     title: "Elegant Gift Box",
     category: "Gift Collections",
   },
   {
+    slug: "curated-gift",
     image: "/images/gift-box-05.jpg",
     title: "Curated Gift",
     category: "Gift Collections",
   },
   {
+    slug: "signature-gift",
     image: "/images/gift-box-06.jpg",
     title: "Signature Gift",
     category: "Gift Collections",
@@ -421,7 +472,6 @@ export default function Home() {
 
       </section>
 
-
       {/* ABOUT */}
       <section
         id="about"
@@ -471,7 +521,6 @@ export default function Home() {
 
       </section>
 
-
       {/* EXPERIENCES */}
       <section
         id="experiences"
@@ -504,83 +553,88 @@ export default function Home() {
 
           </div>
 
-
           <div className="grid gap-5 md:grid-cols-2">
 
             {collections.map((experience) => (
 
-              <article
+              <Link
                 key={experience.number}
-                className="
-                  group
-                  relative
-                  min-h-[520px]
-                  overflow-hidden
-                  border
-                  border-[var(--border)]
-                  bg-[var(--cream)]
-                "
+                href={experience.href}
+                className="block"
               >
 
-                {/* IMAGE */}
-                <div className="absolute inset-0">
+                <article
+                  className="
+                    group
+                    relative
+                    min-h-[520px]
+                    overflow-hidden
+                    border
+                    border-[var(--border)]
+                    bg-[var(--cream)]
+                  "
+                >
 
-                  <Image
-                    src={experience.image}
-                    alt={experience.title}
-                    fill
-                    className="
-                      object-cover
-                      transition-transform
-                      duration-700
-                      group-hover:scale-105
-                    "
-                  />
+                  {/* IMAGE */}
+                  <div className="absolute inset-0">
 
-                  <div
-                    className="
-                      absolute inset-0
-                      bg-gradient-to-t
-                      from-black/70
-                      via-black/15
-                      to-transparent
-                    "
-                  />
+                    <Image
+                      src={experience.image}
+                      alt={experience.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="
+                        object-cover
+                        transition-transform
+                        duration-700
+                        group-hover:scale-105
+                      "
+                    />
 
-                </div>
+                    <div
+                      className="
+                        absolute inset-0
+                        bg-gradient-to-t
+                        from-black/70
+                        via-black/15
+                        to-transparent
+                      "
+                    />
 
+                  </div>
 
-                {/* NUMBER */}
-                <span className="relative z-10 block p-10 text-[10px] tracking-[0.2em] text-white/80">
-                  {experience.number}
-                </span>
-
-
-                {/* CONTENT */}
-                <div className="absolute bottom-0 left-0 right-0 z-10 p-10 text-white">
-
-                  <h3
-                    className="
-                      max-w-[500px]
-                      font-display
-                      text-5xl
-                      leading-[0.9]
-                    "
-                  >
-                    {experience.title}
-                  </h3>
-
-                  <p className="mt-5 text-xs text-white/75">
-                    {experience.description}
-                  </p>
-
-                  <span className="mt-8 block text-[9px] uppercase tracking-[0.18em] text-[var(--gold)]">
-                    Explore Collection →
+                  {/* NUMBER */}
+                  <span className="relative z-10 block p-10 text-[10px] tracking-[0.2em] text-white/80">
+                    {experience.number}
                   </span>
 
-                </div>
+                  {/* CONTENT */}
+                  <div className="absolute bottom-0 left-0 right-0 z-10 p-10 text-white">
 
-              </article>
+                    <h3
+                      className="
+                        max-w-[500px]
+                        font-display
+                        text-5xl
+                        leading-[0.9]
+                      "
+                    >
+                      {experience.title}
+                    </h3>
+
+                    <p className="mt-5 text-xs text-white/75">
+                      {experience.description}
+                    </p>
+
+                    <span className="mt-8 block text-[9px] uppercase tracking-[0.18em] text-[var(--gold)]">
+                      Explore Collection →
+                    </span>
+
+                  </div>
+
+                </article>
+
+              </Link>
 
             ))}
 
@@ -589,7 +643,6 @@ export default function Home() {
         </div>
 
       </section>
-
 
       {/* GALLERY */}
       <section
@@ -628,14 +681,14 @@ export default function Home() {
 
           </div>
 
-
-          {/* MASONRY-STYLE GRID */}
+          {/* GALLERY GRID */}
           <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
 
             {gallery.map((item, index) => (
 
-              <article
-                key={`${item.image}-${index}`}
+              <Link
+                href={`/gallery/${item.slug}`}
+                key={`${item.slug}-${index}`}
                 className="
                   group
                   relative
@@ -658,7 +711,7 @@ export default function Home() {
                   "
                 />
 
-                {/* Overlay */}
+                {/* OVERLAY */}
                 <div
                   className="
                     absolute inset-0
@@ -673,7 +726,7 @@ export default function Home() {
                   "
                 />
 
-                {/* Text */}
+                {/* TEXT */}
                 <div
                   className="
                     absolute bottom-0 left-0 right-0
@@ -698,7 +751,7 @@ export default function Home() {
 
                 </div>
 
-              </article>
+              </Link>
 
             ))}
 
@@ -707,7 +760,6 @@ export default function Home() {
         </div>
 
       </section>
-
 
       {/* FINAL CTA */}
       <section
@@ -750,7 +802,6 @@ export default function Home() {
         </div>
 
       </section>
-
 
       {/* FOOTER */}
       <footer className="bg-[var(--espresso)] px-[6vw] pb-10 text-center text-white">
